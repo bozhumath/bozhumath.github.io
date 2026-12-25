@@ -50,3 +50,8 @@ footer { font-size:15px; border-top:1px solid #d7dce1; margin-top:26px; padding-
   nav,footer { display:none }
   h2,h3 { break-after:avoid }
 }
+
+@media screen {
+  body:has(#publications) { max-width: 1320px }
+  #publications li, #preprints li { text-align: justify; text-align-last: start }
+}
